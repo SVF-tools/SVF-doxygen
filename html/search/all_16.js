@@ -14,7 +14,7 @@ var searchData=
   ['objtypeinference_11',['ObjTypeInference',['../classSVF_1_1ObjTypeInference.html',1,'SVF::ObjTypeInference'],['../classSVF_1_1ObjTypeInference.html#ae8b18f3e71cc14c0cc085742a8f79510',1,'SVF::ObjTypeInference::ObjTypeInference()']]],
   ['objtypeinference_2ecpp_12',['ObjTypeInference.cpp',['../ObjTypeInference_8cpp.html',1,'']]],
   ['objtypeinference_2eh_13',['ObjTypeInference.h',['../ObjTypeInference_8h.html',1,'']]],
-  ['objtypeinfo_14',['ObjTypeInfo',['../classSVF_1_1ObjTypeInfo.html',1,'SVF::ObjTypeInfo'],['../classSVF_1_1ObjTypeInfo.html#acc479e5dabfbf619d7c20133c129a11e',1,'SVF::ObjTypeInfo::ObjTypeInfo()']]],
+  ['objtypeinfo_14',['ObjTypeInfo',['../classSVF_1_1ObjTypeInfo.html',1,'SVF::ObjTypeInfo'],['../classSVF_1_1ObjTypeInfo.html#a359e3239e21cf1fe5fe56de72fb1abb3',1,'SVF::ObjTypeInfo::ObjTypeInfo()']]],
   ['objtypeinfo_2eh_15',['ObjTypeInfo.h',['../ObjTypeInfo_8h.html',1,'']]],
   ['objtypeinfomap_16',['objTypeInfoMap',['../classSVF_1_1PAGBase.html#a24b0c6472a0e24fd6335b26f50fc1e56',1,'SVF::PAGBase']]],
   ['objtytonumfields_17',['objTyToNumFields',['../classSVF_1_1ObjTypeInference.html#a5eae038a7bffb0549ca75cd9c850ff1e',1,'SVF::ObjTypeInference']]],
