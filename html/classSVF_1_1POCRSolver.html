@@ -160,6 +160,8 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:ab0c3d9a0f66c0b7604366d5c5c3b1f63" id="r_ab0c3d9a0f66c0b7604366d5c5c3b1f63"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0c3d9a0f66c0b7604366d5c5c3b1f63">addSucc</a> (const <a class="el" href="namespaceSVF.html#a43a65e0d33af3c743294f7a1139d2301">NodeID</a> key, const <a class="el" href="namespaceSVF.html#a43a65e0d33af3c743294f7a1139d2301">NodeID</a> dst, const <a class="el" href="namespaceSVF.html#a3e0f8e5e6b3c433f557a1ca8e17599c9">Label</a> ty)</td></tr>
 <tr class="memitem:ad9cef1fe91d7904bf6accd88b9a6a55b" id="r_ad9cef1fe91d7904bf6accd88b9a6a55b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9cef1fe91d7904bf6accd88b9a6a55b">addPreds</a> (const <a class="el" href="namespaceSVF.html#a43a65e0d33af3c743294f7a1139d2301">NodeID</a> key, const <a class="el" href="namespaceSVF.html#aa7b6a13e52671de8524b130738aeb564">NodeBS</a> &amp;data, const <a class="el" href="namespaceSVF.html#a3e0f8e5e6b3c433f557a1ca8e17599c9">Label</a> ty)</td></tr>
 <tr class="memitem:aeddfde5219cc523acba1db1092fa3a07" id="r_aeddfde5219cc523acba1db1092fa3a07"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeddfde5219cc523acba1db1092fa3a07">addSuccs</a> (const <a class="el" href="namespaceSVF.html#a43a65e0d33af3c743294f7a1139d2301">NodeID</a> key, const <a class="el" href="namespaceSVF.html#aa7b6a13e52671de8524b130738aeb564">NodeBS</a> &amp;data, const <a class="el" href="namespaceSVF.html#a3e0f8e5e6b3c433f557a1ca8e17599c9">Label</a> ty)</td></tr>
+<tr class="memitem:a07b8c71dfd571c0e0fb784d3b10a54eb" id="r_a07b8c71dfd571c0e0fb784d3b10a54eb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07b8c71dfd571c0e0fb784d3b10a54eb">initializeCFLData</a> ()</td></tr>
+<tr class="memdesc:a07b8c71dfd571c0e0fb784d3b10a54eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Push the edges that a solve starts from and put them into succMap and predMap.  <br /></td></tr>
 <tr class="inherit_header pro_methods_classSVF_1_1CFLSolver"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_classSVF_1_1CFLSolver')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="classSVF_1_1CFLSolver.html">SVF::CFLSolver</a></td></tr>
 <tr class="memitem:ac4fc1de8c07fd0e5b6a03d159f0e09d6 inherit pro_methods_classSVF_1_1CFLSolver" id="r_ac4fc1de8c07fd0e5b6a03d159f0e09d6"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classSVF_1_1CFLEdge.html">CFLEdge</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSVF_1_1CFLSolver.html#ac4fc1de8c07fd0e5b6a03d159f0e09d6">popFromWorklist</a> ()</td></tr>
 <tr class="memdesc:ac4fc1de8c07fd0e5b6a03d159f0e09d6 inherit pro_methods_classSVF_1_1CFLSolver"><td class="mdescLeft">&#160;</td><td class="mdescRight">Worklist operations.  <br /></td></tr>
@@ -1105,42 +1107,89 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Initialize worklist. </p>
 <p>The first solve starts from every edge of the graph. A later one starts from the worklist: an edge added between two solves (<a class="el" href="classSVF_1_1CFLAlias.html#a5b7d65e7e74d596d61a1aad75e53cf27" title="Solving CFL Reachability.">CFLAlias::solve</a>) is pushed when it is added, and processing it joins it with every edge of the graph, so the edges solved before need not be processed again. Epsilon edges are added to the nodes that lack them, which after the first solve are the nodes added since. </p>
-<p>Edges added to the graph since the last solve (<a class="el" href="classSVF_1_1CFLAlias.html#a5b7d65e7e74d596d61a1aad75e53cf27" title="Solving CFL Reachability.">CFLAlias::solve</a> adds edges between solves) enter succMap and predMap</p>
-<p>Foreach production X -&gt; epsilon add X(i,i) if not exist to E and to worklist</p>
 <p>Foreach production X -&gt; epsilon add X(i,i) if not exist to E and to worklist</p>
 
 <p>Reimplemented from <a class="el" href="classSVF_1_1CFLSolver.html#a5e94324ee4137610d5513ed11b36f4ba">SVF::CFLSolver</a>.</p>
 
 <p>Reimplemented in <a class="el" href="classSVF_1_1POCRHybridSolver.html#a2e0b2c8c04b5de0822f91490ebffb174">SVF::POCRHybridSolver</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="CFLSolver_8cpp_source.html#l00203">203</a> of file <a class="el" href="CFLSolver_8cpp_source.html">CFLSolver.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  204</span>{</div>
-<div class="line"><span class="lineno">  207</span>    <a class="code hl_function" href="#af69130dc2dd292890adcc91d5d50a3dc">buildCFLData</a>();</div>
-<div class="line"><span class="lineno">  208</span> </div>
-<div class="line"><span class="lineno">  209</span>    <span class="keywordflow">for</span>(<span class="keyword">auto</span> edge : <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#aedd6c605c4c381c738f4c6682c40d9f2">graph</a>-&gt;getCFLEdges())</div>
-<div class="line"><span class="lineno">  210</span>    {</div>
-<div class="line"><span class="lineno">  211</span>        <a class="code hl_function" href="classSVF_1_1CFLSolver.html#aa6123d73f71b9148d7aafb2ec58bbb34">pushIntoWorklist</a>(edge);</div>
-<div class="line"><span class="lineno">  212</span>    }</div>
-<div class="line"><span class="lineno">  213</span></div>
-<div class="line"><span class="lineno">  216</span>    <span class="keywordflow">for</span>(<span class="keyword">const</span> <a class="code hl_typedef" href="classSVF_1_1CFLSolver.html#a6a0d61a71c25ed2e87c4c15c5175a77e">Production</a>&amp; prod : <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#a89781bbd0edd309b7c473ed154e7c11d">grammar</a>-&gt;getEpsilonProds())</div>
-<div class="line"><span class="lineno">  217</span>    {</div>
-<div class="line"><span class="lineno">  218</span>        <span class="keywordflow">for</span>(<span class="keyword">auto</span> IDMap : <a class="code hl_function" href="#ad980e1cd7bc1defe4b34bf4ee29ede8d">getSuccMap</a>())</div>
-<div class="line"><span class="lineno">  219</span>        {</div>
-<div class="line"><span class="lineno">  220</span>            <a class="code hl_typedef" href="classSVF_1_1CFLSolver.html#a6c5e6474c6dfe0a067d397ea66c24dac">Symbol</a> X = <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#a89781bbd0edd309b7c473ed154e7c11d">grammar</a>-&gt;getLHSSymbol(prod);</div>
-<div class="line"><span class="lineno">  221</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="#ad3c570ffdea011fd06af17571fc566af">addEdge</a>(IDMap.first, IDMap.first, X))</div>
-<div class="line"><span class="lineno">  222</span>            {</div>
-<div class="line"><span class="lineno">  223</span>                CFLNode* i = <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#aedd6c605c4c381c738f4c6682c40d9f2">graph</a>-&gt;getGNode(IDMap.first);</div>
-<div class="line"><span class="lineno">  224</span>                <span class="keyword">const</span> CFLEdge* newEdge = <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#aedd6c605c4c381c738f4c6682c40d9f2">graph</a>-&gt;addCFLEdge(i, i, X);</div>
-<div class="line"><span class="lineno">  225</span>                <a class="code hl_function" href="classSVF_1_1CFLSolver.html#aa6123d73f71b9148d7aafb2ec58bbb34">pushIntoWorklist</a>(newEdge);</div>
-<div class="line"><span class="lineno">  226</span>            }</div>
-<div class="line"><span class="lineno">  227</span>        }</div>
-<div class="line"><span class="lineno">  228</span>    }</div>
-<div class="line"><span class="lineno">  229</span>}</div>
+<p class="definition">Definition at line <a class="el" href="CFLSolver_8cpp_source.html#l00231">231</a> of file <a class="el" href="CFLSolver_8cpp_source.html">CFLSolver.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  232</span>{</div>
+<div class="line"><span class="lineno">  233</span>    <a class="code hl_function" href="#a07b8c71dfd571c0e0fb784d3b10a54eb">initializeCFLData</a>();</div>
+<div class="line"><span class="lineno">  234</span></div>
+<div class="line"><span class="lineno">  237</span>    <span class="keywordflow">for</span>(<span class="keyword">const</span> <a class="code hl_typedef" href="classSVF_1_1CFLSolver.html#a6a0d61a71c25ed2e87c4c15c5175a77e">Production</a>&amp; prod : <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#a89781bbd0edd309b7c473ed154e7c11d">grammar</a>-&gt;getEpsilonProds())</div>
+<div class="line"><span class="lineno">  238</span>    {</div>
+<div class="line"><span class="lineno">  239</span>        <span class="keywordflow">for</span>(<span class="keyword">auto</span> IDMap : <a class="code hl_function" href="#ad980e1cd7bc1defe4b34bf4ee29ede8d">getSuccMap</a>())</div>
+<div class="line"><span class="lineno">  240</span>        {</div>
+<div class="line"><span class="lineno">  241</span>            <a class="code hl_typedef" href="classSVF_1_1CFLSolver.html#a6c5e6474c6dfe0a067d397ea66c24dac">Symbol</a> X = <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#a89781bbd0edd309b7c473ed154e7c11d">grammar</a>-&gt;getLHSSymbol(prod);</div>
+<div class="line"><span class="lineno">  242</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="#ad3c570ffdea011fd06af17571fc566af">addEdge</a>(IDMap.first, IDMap.first, X))</div>
+<div class="line"><span class="lineno">  243</span>            {</div>
+<div class="line"><span class="lineno">  244</span>                CFLNode* i = <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#aedd6c605c4c381c738f4c6682c40d9f2">graph</a>-&gt;getGNode(IDMap.first);</div>
+<div class="line"><span class="lineno">  245</span>                <span class="keyword">const</span> CFLEdge* newEdge = <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#aedd6c605c4c381c738f4c6682c40d9f2">graph</a>-&gt;addCFLEdge(i, i, X);</div>
+<div class="line"><span class="lineno">  246</span>                <a class="code hl_function" href="classSVF_1_1CFLSolver.html#aa6123d73f71b9148d7aafb2ec58bbb34">pushIntoWorklist</a>(newEdge);</div>
+<div class="line"><span class="lineno">  247</span>            }</div>
+<div class="line"><span class="lineno">  248</span>        }</div>
+<div class="line"><span class="lineno">  249</span>    }</div>
+<div class="line"><span class="lineno">  250</span>}</div>
 <div class="ttc" id="aclassSVF_1_1CFLSolver_html_a6a0d61a71c25ed2e87c4c15c5175a77e"><div class="ttname"><a href="classSVF_1_1CFLSolver.html#a6a0d61a71c25ed2e87c4c15c5175a77e">SVF::CFLSolver::Production</a></div><div class="ttdeci">CFGrammar::Production Production</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8h_source.html#l00050">CFLSolver.h:50</a></div></div>
 <div class="ttc" id="aclassSVF_1_1CFLSolver_html_a6c5e6474c6dfe0a067d397ea66c24dac"><div class="ttname"><a href="classSVF_1_1CFLSolver.html#a6c5e6474c6dfe0a067d397ea66c24dac">SVF::CFLSolver::Symbol</a></div><div class="ttdeci">CFGrammar::Symbol Symbol</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8h_source.html#l00051">CFLSolver.h:51</a></div></div>
 <div class="ttc" id="aclassSVF_1_1CFLSolver_html_a89781bbd0edd309b7c473ed154e7c11d"><div class="ttname"><a href="classSVF_1_1CFLSolver.html#a89781bbd0edd309b7c473ed154e7c11d">SVF::CFLSolver::grammar</a></div><div class="ttdeci">CFGrammar * grammar</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8h_source.html#l00110">CFLSolver.h:110</a></div></div>
 <div class="ttc" id="aclassSVF_1_1CFLSolver_html_aa6123d73f71b9148d7aafb2ec58bbb34"><div class="ttname"><a href="classSVF_1_1CFLSolver.html#aa6123d73f71b9148d7aafb2ec58bbb34">SVF::CFLSolver::pushIntoWorklist</a></div><div class="ttdeci">virtual bool pushIntoWorklist(const CFLEdge *item)</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8h_source.html#l00085">CFLSolver.h:85</a></div></div>
+<div class="ttc" id="aclassSVF_1_1POCRSolver_html_a07b8c71dfd571c0e0fb784d3b10a54eb"><div class="ttname"><a href="#a07b8c71dfd571c0e0fb784d3b10a54eb">SVF::POCRSolver::initializeCFLData</a></div><div class="ttdeci">void initializeCFLData()</div><div class="ttdoc">Push the edges that a solve starts from and put them into succMap and predMap.</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8cpp_source.html#l00209">CFLSolver.cpp:209</a></div></div>
 <div class="ttc" id="aclassSVF_1_1POCRSolver_html_ad980e1cd7bc1defe4b34bf4ee29ede8d"><div class="ttname"><a href="#ad980e1cd7bc1defe4b34bf4ee29ede8d">SVF::POCRSolver::getSuccMap</a></div><div class="ttdeci">DataMap &amp; getSuccMap()</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8h_source.html#l00186">CFLSolver.h:186</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a07b8c71dfd571c0e0fb784d3b10a54eb" name="a07b8c71dfd571c0e0fb784d3b10a54eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07b8c71dfd571c0e0fb784d3b10a54eb">&#9670;&#160;</a></span>initializeCFLData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void POCRSolver::initializeCFLData </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Push the edges that a solve starts from and put them into succMap and predMap. </p>
+<p>As in <a class="el" href="classSVF_1_1CFLSolver.html#a5e94324ee4137610d5513ed11b36f4ba" title="Initialize worklist.">CFLSolver::initialize</a>, the first solve starts from every edge of the graph, and a later one from the worklist, which holds the edges added since the last solve (<a class="el" href="classSVF_1_1CFLAlias.html#a5b7d65e7e74d596d61a1aad75e53cf27" title="Solving CFL Reachability.">CFLAlias::solve</a> pushes each edge it adds). The edges a solve starts from enter succMap and predMap before any edge is processed, so that processing each joins it with every edge of the graph. </p>
+
+<p class="definition">Definition at line <a class="el" href="CFLSolver_8cpp_source.html#l00209">209</a> of file <a class="el" href="CFLSolver_8cpp_source.html">CFLSolver.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  210</span>{</div>
+<div class="line"><span class="lineno">  211</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="classSVF_1_1CFLSolver.html#a8cc43abe1e5158ce442c97454fa027e3">initialized</a>)</div>
+<div class="line"><span class="lineno">  212</span>    {</div>
+<div class="line"><span class="lineno">  213</span>        <a class="code hl_function" href="#af69130dc2dd292890adcc91d5d50a3dc">buildCFLData</a>();</div>
+<div class="line"><span class="lineno">  214</span>        <span class="keywordflow">for</span>(<span class="keyword">auto</span> edge : <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#aedd6c605c4c381c738f4c6682c40d9f2">graph</a>-&gt;getCFLEdges())</div>
+<div class="line"><span class="lineno">  215</span>        {</div>
+<div class="line"><span class="lineno">  216</span>            <a class="code hl_function" href="classSVF_1_1CFLSolver.html#aa6123d73f71b9148d7aafb2ec58bbb34">pushIntoWorklist</a>(edge);</div>
+<div class="line"><span class="lineno">  217</span>        }</div>
+<div class="line"><span class="lineno">  218</span>        <a class="code hl_variable" href="classSVF_1_1CFLSolver.html#a8cc43abe1e5158ce442c97454fa027e3">initialized</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  219</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  220</span>    }</div>
+<div class="line"><span class="lineno">  221</span>    std::vector&lt;const CFLEdge*&gt; addedEdges;</div>
+<div class="line"><span class="lineno">  222</span>    <span class="keywordflow">while</span> (!<a class="code hl_function" href="classSVF_1_1CFLSolver.html#ab17e45749a732a0ca29eecf6359e2f2f">isWorklistEmpty</a>())</div>
+<div class="line"><span class="lineno">  223</span>        addedEdges.push_back(<a class="code hl_function" href="classSVF_1_1CFLSolver.html#ac4fc1de8c07fd0e5b6a03d159f0e09d6">popFromWorklist</a>());</div>
+<div class="line"><span class="lineno">  224</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> CFLEdge* edge : addedEdges)</div>
+<div class="line"><span class="lineno">  225</span>    {</div>
+<div class="line"><span class="lineno">  226</span>        <a class="code hl_function" href="#ad3c570ffdea011fd06af17571fc566af">addEdge</a>(edge-&gt;getSrcID(), edge-&gt;getDstID(), edge-&gt;getEdgeKind());</div>
+<div class="line"><span class="lineno">  227</span>        <a class="code hl_function" href="classSVF_1_1CFLSolver.html#aa6123d73f71b9148d7aafb2ec58bbb34">pushIntoWorklist</a>(edge);</div>
+<div class="line"><span class="lineno">  228</span>    }</div>
+<div class="line"><span class="lineno">  229</span>}</div>
+<div class="ttc" id="aclassSVF_1_1CFLSolver_html_a8cc43abe1e5158ce442c97454fa027e3"><div class="ttname"><a href="classSVF_1_1CFLSolver.html#a8cc43abe1e5158ce442c97454fa027e3">SVF::CFLSolver::initialized</a></div><div class="ttdeci">bool initialized</div><div class="ttdoc">Whether every edge of the graph has been pushed into the worklist (initialize).</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8h_source.html#l00114">CFLSolver.h:114</a></div></div>
+<div class="ttc" id="aclassSVF_1_1CFLSolver_html_ab17e45749a732a0ca29eecf6359e2f2f"><div class="ttname"><a href="classSVF_1_1CFLSolver.html#ab17e45749a732a0ca29eecf6359e2f2f">SVF::CFLSolver::isWorklistEmpty</a></div><div class="ttdeci">virtual bool isWorklistEmpty()</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8h_source.html#l00089">CFLSolver.h:89</a></div></div>
+<div class="ttc" id="aclassSVF_1_1CFLSolver_html_ac4fc1de8c07fd0e5b6a03d159f0e09d6"><div class="ttname"><a href="classSVF_1_1CFLSolver.html#ac4fc1de8c07fd0e5b6a03d159f0e09d6">SVF::CFLSolver::popFromWorklist</a></div><div class="ttdeci">const CFLEdge * popFromWorklist()</div><div class="ttdoc">Worklist operations.</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8h_source.html#l00097">CFLSolver.h:97</a></div></div>
 <div class="ttc" id="aclassSVF_1_1POCRSolver_html_af69130dc2dd292890adcc91d5d50a3dc"><div class="ttname"><a href="#af69130dc2dd292890adcc91d5d50a3dc">SVF::POCRSolver::buildCFLData</a></div><div class="ttdeci">virtual void buildCFLData()</div><div class="ttdoc">Init CFLData.</div><div class="ttdef"><b>Definition</b> <a href="CFLSolver_8cpp_source.html#l00143">CFLSolver.cpp:143</a></div></div>
 </div><!-- fragment -->
 </div>
