@@ -54,7 +54,7 @@ var searchData=
   ['initdomtree_51',['initDomTree',['../classSVF_1_1PAGBuilder.html#a5f8e01e1c25e8a341fce9077150b6b0b',1,'SVF::PAGBuilder']]],
   ['initextapibufoverflowcheckrules_52',['initExtAPIBufOverflowCheckRules',['../classSVF_1_1BufOverflowDetector.html#abd940b41cca8134a59e87491ff0d0162',1,'SVF::BufOverflowDetector']]],
   ['initextfunmap_53',['initExtFunMap',['../classSVF_1_1AbsExtAPI.html#a3e83c68d66b330f905847f48149fecd9',1,'SVF::AbsExtAPI']]],
-  ['initfunobjvar_54',['initFunObjVar',['../classSVF_1_1PAGBuilder.html#a2b62a134037fc7305a8f1aa3d581734c',1,'SVF::PAGBuilder::initFunObjVar()'],['../classSVF_1_1FunObjVar.html#aebb3e2b0705673bbf026204c4bc3c0d9',1,'SVF::FunObjVar::initFunObjVar()']]],
+  ['initfunobjvar_54',['initFunObjVar',['../classSVF_1_1PAGBuilder.html#a2b62a134037fc7305a8f1aa3d581734c',1,'SVF::PAGBuilder::initFunObjVar()'],['../classSVF_1_1FunObjVar.html#a3f67922f564c55f462b76534144ab77a',1,'SVF::FunObjVar::initFunObjVar()']]],
   ['initialglobal_55',['InitialGlobal',['../classSVF_1_1PAGBuilder.html#a280244168f951cb2d6a061583c20c432',1,'SVF::PAGBuilder']]],
   ['initialise_56',['initialise',['../classSVF_1_1DDAClient.html#af24c2760a0227c7387b55cf004a4502f',1,'SVF::DDAClient']]],
   ['initialiseaggregatereturns_57',['initialiseAggregateReturns',['../classSVF_1_1PAGBuilder.html#aa3f7ddf94cfdbf72e352cba91e3cf25b',1,'SVF::PAGBuilder']]],
