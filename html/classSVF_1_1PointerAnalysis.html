@@ -169,6 +169,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a075f928bd2dfd87b61ecfc9a29135691"><td class="mdescLeft">&#160;</td><td class="mdescRight">get <a class="el" href="classSVF_1_1CHGraph.html">CHGraph</a>  <br /></td></tr>
 <tr class="memitem:ade41f3562704d56c7490dcfc941b3437" id="r_ade41f3562704d56c7490dcfc941b3437"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade41f3562704d56c7490dcfc941b3437">getVFnsFromCHA</a> (const <a class="el" href="classSVF_1_1CallICFGNode.html">CallICFGNode</a> *cs, <a class="el" href="#af574a9dfa397c702d8160a81db807845">VFunSet</a> &amp;vfns)</td></tr>
 <tr class="memitem:a011b8401f5ed5fdb6cd507053465a7a2" id="r_a011b8401f5ed5fdb6cd507053465a7a2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a011b8401f5ed5fdb6cd507053465a7a2">getVFnsFromPts</a> (const <a class="el" href="classSVF_1_1CallICFGNode.html">CallICFGNode</a> *cs, const <a class="el" href="classSVF_1_1PointsTo.html">PointsTo</a> &amp;target, <a class="el" href="#af574a9dfa397c702d8160a81db807845">VFunSet</a> &amp;vfns)</td></tr>
+<tr class="memitem:a956a75c53ea0478b652d2f388053e906" id="r_a956a75c53ea0478b652d2f388053e906"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a956a75c53ea0478b652d2f388053e906">isResolvedByCHA</a> (const <a class="el" href="classSVF_1_1CallICFGNode.html">CallICFGNode</a> *cs) const</td></tr>
 <tr class="memitem:a6a5dec067fa2a1babc83f36daa8afcc3" id="r_a6a5dec067fa2a1babc83f36daa8afcc3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a5dec067fa2a1babc83f36daa8afcc3">connectVCallToVFns</a> (const <a class="el" href="classSVF_1_1CallICFGNode.html">CallICFGNode</a> *cs, const <a class="el" href="#af574a9dfa397c702d8160a81db807845">VFunSet</a> &amp;vfns, <a class="el" href="#a35bd5f0fb2c146199e9f1aa6a19b4062">CallEdgeMap</a> &amp;newEdges)</td></tr>
 <tr class="memitem:ac04b64a5884710508b304f93da88c7ba" id="r_ac04b64a5884710508b304f93da88c7ba"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac04b64a5884710508b304f93da88c7ba">resolveCPPIndCalls</a> (const <a class="el" href="classSVF_1_1CallICFGNode.html">CallICFGNode</a> *cs, const <a class="el" href="classSVF_1_1PointsTo.html">PointsTo</a> &amp;target, <a class="el" href="#a35bd5f0fb2c146199e9f1aa6a19b4062">CallEdgeMap</a> &amp;newEdges)</td></tr>
 <tr class="memdesc:ac04b64a5884710508b304f93da88c7ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve cpp indirect call edges.  <br /></td></tr>
@@ -2310,6 +2311,37 @@ Private Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">  152</span>    }</div>
 <div class="line"><span class="lineno">  153</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">  154</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a956a75c53ea0478b652d2f388053e906" name="a956a75c53ea0478b652d2f388053e906"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a956a75c53ea0478b652d2f388053e906">&#9670;&#160;</a></span>isResolvedByCHA()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SVF::PointerAnalysis::isResolvedByCHA </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classSVF_1_1CallICFGNode.html">CallICFGNode</a> *</td>          <td class="paramname"><span class="paramname"><em>cs</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether the class hierarchy has vtables for a virtual call. A call through a table of function pointers, as in <span class="tt">obj-&gt;table[1](obj)</span> in C or a call on a Rust trait object, has the same instructions as a C++ virtual call but no class. Its table is an ordinary object, so the points-to set of the function pointer has the callees. </p>
+
+<p class="definition">Definition at line <a class="el" href="PointerAnalysis_8h_source.html#l00393">393</a> of file <a class="el" href="PointerAnalysis_8h_source.html">PointerAnalysis.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  394</span>    {</div>
+<div class="line"><span class="lineno">  395</span>        <span class="keywordflow">return</span> cs-&gt;isVirtualCall() &amp;&amp; <a class="code hl_variable" href="#a0c0fce2539bb9ec6c824f6584a0f6b33">chgraph</a>-&gt;csHasVtblsBasedonCHA(cs);</div>
+<div class="line"><span class="lineno">  396</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
