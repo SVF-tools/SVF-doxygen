@@ -25,13 +25,12 @@ var searchData=
   ['outcfledges_22',['outCFLEdges',['../classSVF_1_1CFLNode.html#a47eba9df9dc664e56631ecc9b6146b33',1,'SVF::CFLNode']]],
   ['outedgekindtosetmap_23',['OutEdgeKindToSetMap',['../classSVF_1_1SVFVar.html#a3775dd07e89ea6b25950a8b900a4ceab',1,'SVF::SVFVar']]],
   ['outedges_24',['OutEdges',['../classSVF_1_1GenericNode.html#a04aa14df71ffa60a54c870842c552889',1,'SVF::GenericNode']]],
-  ['outicfgedges_25',['outICFGEdges',['../classSVF_1_1SVFLoop.html#ad17edf0d1dcca5eebc9789a5015c769d',1,'SVF::SVFLoop']]],
-  ['outofbudgetdpms_26',['outOfBudgetDpms',['../classSVF_1_1DDAVFSolver.html#aad57a954473f3099188cf8c8fba87880',1,'SVF::DDAVFSolver']]],
-  ['outofbudgetquery_27',['outOfBudgetQuery',['../classSVF_1_1DDAVFSolver.html#afdecfbacc64cb8d694268aa73ec8a7b6',1,'SVF::DDAVFSolver']]],
-  ['outputname_28',['OutputName',['../classSVF_1_1Options.html#ad989eab7d521e9933ac8e46e1c29f662',1,'SVF::Options']]],
-  ['outupdatedvarmap_29',['outUpdatedVarMap',['../classSVF_1_1MutableIncDFPTData.html#af5f7db6c55037a0e117a36982736039e',1,'SVF::MutableIncDFPTData::outUpdatedVarMap'],['../classSVF_1_1PersistentIncDFPTData.html#a054f8e2a0668387c092b2802e64a4df0',1,'SVF::PersistentIncDFPTData::outUpdatedVarMap']]],
-  ['overlaycandidates_30',['overlayCandidates',['../classSVF_1_1MTASVFGBuilder.html#a485254a9df7a86f03d97bf4ca96c3140',1,'SVF::MTASVFGBuilder']]],
-  ['overlayscope_31',['overlayScope',['../classSVF_1_1MTASVFGBuilder.html#ad61b9a450a6b27bffbe97a203752de3f',1,'SVF::MTASVFGBuilder']]],
-  ['owned_5fctx_32',['owned_ctx',['../classSVF_1_1LLVMModuleSet.html#a4b678ce8642fcdab0582cd626b7ac7c5',1,'SVF::LLVMModuleSet']]],
-  ['owned_5fmodules_33',['owned_modules',['../classSVF_1_1LLVMModuleSet.html#ae365189769640adb919a23c36978e5e2',1,'SVF::LLVMModuleSet']]]
+  ['outofbudgetdpms_25',['outOfBudgetDpms',['../classSVF_1_1DDAVFSolver.html#aad57a954473f3099188cf8c8fba87880',1,'SVF::DDAVFSolver']]],
+  ['outofbudgetquery_26',['outOfBudgetQuery',['../classSVF_1_1DDAVFSolver.html#afdecfbacc64cb8d694268aa73ec8a7b6',1,'SVF::DDAVFSolver']]],
+  ['outputname_27',['OutputName',['../classSVF_1_1Options.html#ad989eab7d521e9933ac8e46e1c29f662',1,'SVF::Options']]],
+  ['outupdatedvarmap_28',['outUpdatedVarMap',['../classSVF_1_1MutableIncDFPTData.html#af5f7db6c55037a0e117a36982736039e',1,'SVF::MutableIncDFPTData::outUpdatedVarMap'],['../classSVF_1_1PersistentIncDFPTData.html#a054f8e2a0668387c092b2802e64a4df0',1,'SVF::PersistentIncDFPTData::outUpdatedVarMap']]],
+  ['overlaycandidates_29',['overlayCandidates',['../classSVF_1_1MTASVFGBuilder.html#a485254a9df7a86f03d97bf4ca96c3140',1,'SVF::MTASVFGBuilder']]],
+  ['overlayscope_30',['overlayScope',['../classSVF_1_1MTASVFGBuilder.html#ad61b9a450a6b27bffbe97a203752de3f',1,'SVF::MTASVFGBuilder']]],
+  ['owned_5fctx_31',['owned_ctx',['../classSVF_1_1LLVMModuleSet.html#a4b678ce8642fcdab0582cd626b7ac7c5',1,'SVF::LLVMModuleSet']]],
+  ['owned_5fmodules_32',['owned_modules',['../classSVF_1_1LLVMModuleSet.html#ae365189769640adb919a23c36978e5e2',1,'SVF::LLVMModuleSet']]]
 ];

@@ -37,11 +37,9 @@ var searchData=
   ['lookupcomplements_34',['lookupComplements',['../classSVF_1_1PersistentPointsToCache.html#a47f4e8ef1461396afb2e1c3cbe055e95',1,'SVF::PersistentPointsToCache']]],
   ['lookupintersections_35',['lookupIntersections',['../classSVF_1_1PersistentPointsToCache.html#a15d3235017b35f4a5c668d0b6626faff',1,'SVF::PersistentPointsToCache']]],
   ['lookupunions_36',['lookupUnions',['../classSVF_1_1PersistentPointsToCache.html#ace976f138cf1b8ab6bbf7a5c5d0b60b8',1,'SVF::PersistentPointsToCache']]],
-  ['loopanalysis_37',['LoopAnalysis',['../classSVF_1_1Options.html#abfd13c7d998333290b39354178739f2c',1,'SVF::Options']]],
-  ['loopanddom_38',['loopAndDom',['../classSVF_1_1FunObjVar.html#a56981c2f8bd44a54639197d9077e0293',1,'SVF::FunObjVar']]],
-  ['loopbound_39',['LoopBound',['../classSVF_1_1Options.html#a17f11eb3e9a3178395e8574a027b181e',1,'SVF::Options']]],
-  ['loopbound_40',['loopBound',['../classSVF_1_1SVFLoop.html#ac4e2c365e2a08477381802205029b85c',1,'SVF::SVFLoop']]],
-  ['lowerbound_41',['lowerBound',['../structSVF_1_1AbstractInterpretation_1_1AllocationSizeBounds.html#a82976b6fdb8f8ffd5ab617fe17a79c25',1,'SVF::AbstractInterpretation::AllocationSizeBounds']]],
-  ['lowlink_42',['lowlink',['../structSVF_1_1VersionedFlowSensitive_1_1SCC_1_1NodeData.html#a6d66813dfb5338c22de62c100e951cf2',1,'SVF::VersionedFlowSensitive::SCC::NodeData']]],
-  ['lsa_43',['lsa',['../classSVF_1_1MTA.html#a80a44f3aa41d4259523c94044983c509',1,'SVF::MTA']]]
+  ['loopanddom_37',['loopAndDom',['../classSVF_1_1FunObjVar.html#a56981c2f8bd44a54639197d9077e0293',1,'SVF::FunObjVar']]],
+  ['loopbound_38',['LoopBound',['../classSVF_1_1Options.html#a17f11eb3e9a3178395e8574a027b181e',1,'SVF::Options']]],
+  ['lowerbound_39',['lowerBound',['../structSVF_1_1AbstractInterpretation_1_1AllocationSizeBounds.html#a82976b6fdb8f8ffd5ab617fe17a79c25',1,'SVF::AbstractInterpretation::AllocationSizeBounds']]],
+  ['lowlink_40',['lowlink',['../structSVF_1_1VersionedFlowSensitive_1_1SCC_1_1NodeData.html#a6d66813dfb5338c22de62c100e951cf2',1,'SVF::VersionedFlowSensitive::SCC::NodeData']]],
+  ['lsa_41',['lsa',['../classSVF_1_1MTA.html#a80a44f3aa41d4259523c94044983c509',1,'SVF::MTA']]]
 ];
