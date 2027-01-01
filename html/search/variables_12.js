@@ -41,13 +41,12 @@ var searchData=
   ['return_5fparse_5fend_38',['return_parse_end',['../cJSON_8h.html#a7725ae4fa33fc499614c6895ee9ee44a',1,'return_parse_end:&#160;cJSON.h'],['../cJSON_8cpp.html#a1a7c63ae727dcb98b54e081b2ff17ed9',1,'return_parse_end:&#160;cJSON.cpp']]],
   ['returnedgroups_39',['returnedGroups',['../classSVF_1_1SparseObjGraph.html#a5c9abbd8fd79227f858b25d3f1bdb999',1,'SVF::SparseObjGraph']]],
   ['returnedgroupsbycallee_40',['returnedGroupsByCallee',['../classSVF_1_1SparseObjGraph.html#a6533a0b8f515ec4503ce52a7416ef2de',1,'SVF::SparseObjGraph']]],
-  ['returnfunobjsymmap_41',['returnFunObjSymMap',['../classSVF_1_1PAGBase.html#a3ed82f24b57fdf5a3e67daf61538c501',1,'SVF::PAGBase']]],
-  ['returnsymmap_42',['returnSymMap',['../classSVF_1_1LLVMModuleSet.html#a98e5fc56406ce00cdcb27a5abaf3aeb1',1,'SVF::LLVMModuleSet']]],
-  ['rev_43',['rev',['../classSVF_1_1PTData.html#a46fa3ec6462f3dda19549340281bb219',1,'SVF::PTData']]],
-  ['reversenodemapping_44',['reverseNodeMapping',['../classSVF_1_1PointsTo.html#a1ae4abe690d21eb5aaf2154243b604c1',1,'SVF::PointsTo']]],
-  ['revptsmap_45',['revPtsMap',['../classSVF_1_1MutablePTData.html#ad8c9fc1b290372ed9c68e54687724b64',1,'SVF::MutablePTData::revPtsMap'],['../classSVF_1_1PersistentPTData.html#a7b43ad5045ebdaa86f2587ea3f2f9563',1,'SVF::PersistentPTData::revPtsMap']]],
-  ['rid_46',['rid',['../classSVF_1_1MemRegion.html#aeb8ba1e0c907aeb3de84d8bd899c98b4',1,'SVF::MemRegion']]],
-  ['root_47',['root',['../classSVF_1_1ProgSlice.html#ada13c2389d43973ff7db18b7fca90087',1,'SVF::ProgSlice']]],
-  ['routelabels_48',['routeLabels',['../classSVF_1_1SparseObjGraph.html#a6cf8638fee48c972989df501fb4ca2c4',1,'SVF::SparseObjGraph']]],
-  ['rununcallfuncs_49',['RunUncallFuncs',['../classSVF_1_1Options.html#abbdf86ddc2fb37d03b7ef7a9bcc4ce29',1,'SVF::Options']]]
+  ['returnsymmap_41',['returnSymMap',['../classSVF_1_1LLVMModuleSet.html#a98e5fc56406ce00cdcb27a5abaf3aeb1',1,'SVF::LLVMModuleSet']]],
+  ['rev_42',['rev',['../classSVF_1_1PTData.html#a46fa3ec6462f3dda19549340281bb219',1,'SVF::PTData']]],
+  ['reversenodemapping_43',['reverseNodeMapping',['../classSVF_1_1PointsTo.html#a1ae4abe690d21eb5aaf2154243b604c1',1,'SVF::PointsTo']]],
+  ['revptsmap_44',['revPtsMap',['../classSVF_1_1MutablePTData.html#ad8c9fc1b290372ed9c68e54687724b64',1,'SVF::MutablePTData::revPtsMap'],['../classSVF_1_1PersistentPTData.html#a7b43ad5045ebdaa86f2587ea3f2f9563',1,'SVF::PersistentPTData::revPtsMap']]],
+  ['rid_45',['rid',['../classSVF_1_1MemRegion.html#aeb8ba1e0c907aeb3de84d8bd899c98b4',1,'SVF::MemRegion']]],
+  ['root_46',['root',['../classSVF_1_1ProgSlice.html#ada13c2389d43973ff7db18b7fca90087',1,'SVF::ProgSlice']]],
+  ['routelabels_47',['routeLabels',['../classSVF_1_1SparseObjGraph.html#a6cf8638fee48c972989df501fb4ca2c4',1,'SVF::SparseObjGraph']]],
+  ['rununcallfuncs_48',['RunUncallFuncs',['../classSVF_1_1Options.html#abbdf86ddc2fb37d03b7ef7a9bcc4ce29',1,'SVF::Options']]]
 ];

@@ -882,7 +882,7 @@ var searchData=
   ['getretpe_879',['getRetPE',['../classSVF_1_1RetCFGEdge.html#abf4416942383dcea0e389ae1e2a98c02',1,'SVF::RetCFGEdge']]],
   ['getretsite_880',['getRetSite',['../classSVF_1_1ProgSlice.html#a07ce77afbf69d5e2a47afaa39eaea886',1,'SVF::ProgSlice']]],
   ['getreturnmuset_881',['getReturnMuSet',['../classSVF_1_1MemSSA.html#adc7b0ca8de1fe883946f0bbcc6fe8220',1,'SVF::MemSSA']]],
-  ['getreturnnode_882',['getReturnNode',['../classSVF_1_1LLVMModuleSet.html#a66d30c4cee6a2fe0da738437b0102519',1,'SVF::LLVMModuleSet::getReturnNode()'],['../classSVF_1_1PAGBuilder.html#aca6a555cfc99c13f6614a9497c06dd81',1,'SVF::PAGBuilder::getReturnNode()'],['../classSVF_1_1ConstraintGraph.html#a711c42bdea07b34127921dd7de07f0d8',1,'SVF::ConstraintGraph::getReturnNode()'],['../classSVF_1_1PAGBase.html#a6b056859c290427bca1d15106f5387c5',1,'SVF::PAGBase::getReturnNode()']]],
+  ['getreturnnode_882',['getReturnNode',['../classSVF_1_1LLVMModuleSet.html#a66d30c4cee6a2fe0da738437b0102519',1,'SVF::LLVMModuleSet']]],
   ['getreturntype_883',['getReturnType',['../classSVF_1_1SVFFunctionType.html#a1f1aca9c6ac8c61082efd2b1b2d6ac16',1,'SVF::SVFFunctionType::getReturnType()'],['../classSVF_1_1FunObjVar.html#a65e93d934c7530a5c4f6e2c522d8f2cd',1,'SVF::FunObjVar::getReturnType()']]],
   ['getrev_884',['getRev',['../classSVF_1_1ActualRetVFGNode.html#ae86167cfc937db3c73316c2085e18296',1,'SVF::ActualRetVFGNode']]],
   ['getreversenodemapping_885',['getReverseNodeMapping',['../classSVF_1_1NodeIDAllocator_1_1Clusterer.html#a36b25188130f4c21d145c950a70d616f',1,'SVF::NodeIDAllocator::Clusterer']]],
